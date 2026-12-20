@@ -22,14 +22,14 @@ public class App {
         ArtistView artistView = new ArtistView(artistService, scanner);
         artistView.handleMenu();
 
-        ArtistRepository albumRepository = new ArtistRepositoryImpl(db);
-        ArtistService albumService = new ArtistServiceImpl((albumRepository));
-        ArtistView albumView = new ArtistView(albumService, scanner);
+        AlbumRepository albumRepository = new AlbumRepositoryImpl(db);
+        AlbumService albumService = new AlbumServiceImpl((albumRepository));
+        AlbumView albumView = new AlbumView(albumService, scanner);
         albumView.handleMenu();
 
-        ArtistRepository songRepository = new ArtistRepositoryImpl(db);
-        ArtistService songService = new ArtistServiceImpl((songRepository));
-        ArtistView songView = new ArtistView(songService, scanner);
+        SongRepository songRepository = new SongRepositoryImpl(db);
+        SongService songService = new SongServiceImpl((songRepository));
+        SongView songView = new SongView(songService, scanner);
         songView.handleMenu();
 
         scanner.close();

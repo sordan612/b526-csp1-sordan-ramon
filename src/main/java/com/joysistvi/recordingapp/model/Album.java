@@ -78,11 +78,15 @@ public class Album {
         this.artistName = artistName;
     }
 
-    public boolean getArchived() {
+    public boolean isArchived() {
         return archived;
     }
 
     public void setArchived(boolean archived) {
         this.archived = archived;
+    }
+
+    public boolean getArchived() {
+        return archived;
     }
 }
