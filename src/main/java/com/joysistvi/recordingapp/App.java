@@ -44,26 +44,6 @@ public class App {
         ArtistView songView = new ArtistView(songService, scanner);
         songView.handleMenu();
 
-
-//        // 1. Wire Artist (Repository -> Service -> View)
-//        ArtistRepository artistRepository = new ArtistRepositoryImpl(db);
-//        ArtistService artistService = new ArtistServiceImpl(artistRepository);
-//        ArtistView artistView = new ArtistView(artistService, scanner);
-//
-//        // 2. Wire Album (Repository -> Service -> View)
-//        AlbumRepository albumRepository = new AlbumRepositoryImpl(db);
-//        AlbumService albumService = new AlbumServiceImpl(albumRepository);
-//        AlbumView albumView = new AlbumView(albumService, scanner);
-//
-//        // 3. Wire Song (Repository -> Service -> View)
-//        SongRepository songRepository = new SongRepositoryImpl(db);
-//        SongService songService = new SongServiceImpl(songRepository);
-//        SongView songView = new SongView(songService, scanner);
-//
-//
-//        App app = new App(scanner, artistView, albumView, songView);
-//        app.run();
-
         scanner.close();
     }
 
