@@ -13,4 +13,5 @@ public interface SongRepository {
     boolean restoreById(int id);
     List<Song> searchByTitle(String keyword);
     Song findById(int id);
+    Song getSongById(int id);
 }

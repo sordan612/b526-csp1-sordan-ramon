@@ -70,6 +70,14 @@ public class AlbumView {
         printAlbumTable("\n----- Active Albums -----", albumService.getAllActiveAlbums(), "No active albums found.");
     }
 
+    public void displayArchivedAlbums() {
+        printAlbumTable(
+                "\n----- Archived Albums -----",
+                albumService.getAllArchivedAlbums(),
+                "No archived albums found."
+        );
+    }
+
     public void promptCreateAlbum() {
         System.out.println("\n=== CREATE Album ===");
         System.out.print("Enter album name: ");

@@ -211,6 +211,11 @@ public class SongRepositoryImpl implements SongRepository {
         return null;
     }
 
+    @Override
+    public Song getSongById(int id) {
+        return null;
+    }
+
     private Song mapRowToSong(ResultSet rs) throws SQLException {
         Song song = new Song();
         song.setId(rs.getInt("id"));

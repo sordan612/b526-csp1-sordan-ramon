@@ -22,6 +22,7 @@ public class Album {
 
     }
 
+
     public Album(String name, int year, int artistId) {
         this.name = name;
         this.year = year;
@@ -76,11 +77,11 @@ public class Album {
     public void setArtistName(String artistName) {
         this.artistName = artistName;
     }
-    public boolean isIs_archived() {
+    public boolean archived() {
         return archived;
     }
 
-    public void setIs_archived(boolean is_archived) {
+    public void archived(boolean is_archived) {
         this.archived = is_archived;
     }
 

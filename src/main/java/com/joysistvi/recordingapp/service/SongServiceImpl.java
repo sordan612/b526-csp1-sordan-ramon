@@ -95,6 +95,14 @@ public class SongServiceImpl implements SongService {
         return songRepository.findById(id);
     }
 
+    @Override
+    public Song getSongById(int id) {
+        if (id <= 0) {
+            return null;
+        }
+        return songRepository.findById(id);
+    }
+
     private boolean isValidSongInput(String title, String genre, String length, int albumId) {
         if (title == null || title.trim().isEmpty()) {
             System.out.println("Validation Error: Song title cannot be blank.");

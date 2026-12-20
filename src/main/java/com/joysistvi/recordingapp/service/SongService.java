@@ -13,4 +13,5 @@ public interface SongService {
     boolean restoreSong(int id);
     List<Song> searchSongs(String keyword);
     Song findById(int id);
+    Song getSongById(int id);
 }
