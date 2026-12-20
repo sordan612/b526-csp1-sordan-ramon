@@ -23,6 +23,11 @@ public class AlbumServiceImpl implements AlbumService {
     }
 
     @Override
+    public List<Album> displayArchivedAlbums() {
+        return List.of();
+    }
+
+    @Override
     public boolean createAlbum(String name, int year, int artistId) {
         if (!isValidAlbumInput(name, year, artistId)) {
             return false;
@@ -88,6 +93,14 @@ public class AlbumServiceImpl implements AlbumService {
             return null;
         }
         return albumRepository.findById(id);
+    }
+
+    @Override
+    public Album getAlbumById(int id) {
+        if (id <= 0) {
+            return null;
+        }
+        return null;
     }
 
     private boolean isValidAlbumInput(String name, int year, int artistId) {

@@ -12,18 +12,6 @@ import java.util.Scanner;
 // Starting point
 public class App {
 
-//    private final Scanner scanner;
-//    private final ArtistView artistView;
-//    private final AlbumView albumView;
-//    private final SongView songView;
-//
-//    public App(Scanner scanner, ArtistView artistView, AlbumView albumView,
-//               SongView songView) {
-//        this.scanner = scanner;
-//        this.artistView = artistView;
-//        this.albumView = albumView;
-//        this.songView = songView;
-//    }
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);

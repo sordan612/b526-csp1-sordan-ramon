@@ -15,5 +15,6 @@ public interface AlbumRepository {
     boolean restoreById(int id);
     List<Album> searchByName(String keyword);
     Album findById(int id);
+    Album getAlbumById(int id);
 
 }

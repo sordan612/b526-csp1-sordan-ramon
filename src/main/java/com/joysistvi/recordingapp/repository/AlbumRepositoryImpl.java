@@ -35,7 +35,8 @@ public class AlbumRepositoryImpl implements AlbumRepository {
                         rs.getString("name"),
                         rs.getInt("year"),
                         rs.getInt("artist_id"),
-                        rs.getString("artist_name")
+                        rs.getString("artist_name"),
+                        rs.getBoolean("is_archived")
                 ));
             }
         } catch (SQLException e) {
@@ -63,7 +64,8 @@ public class AlbumRepositoryImpl implements AlbumRepository {
                         rs.getString("name"),
                         rs.getInt("year"),
                         rs.getInt("artist_id"),
-                        rs.getString("artist_name")
+                        rs.getString("artist_name"),
+                        rs.getBoolean("is_archived")
                 ));
             }
         } catch (SQLException e) {
@@ -177,7 +179,8 @@ public class AlbumRepositoryImpl implements AlbumRepository {
                             rs.getString("name"),
                             rs.getInt("year"),
                             rs.getInt("artist_id"),
-                            rs.getString("artist_name")
+                            rs.getString("artist_name"),
+                            rs.getBoolean("is_archived")
                     ));
                 }
             }
@@ -211,6 +214,11 @@ public class AlbumRepositoryImpl implements AlbumRepository {
         } catch (SQLException e) {
             System.out.println("Error finding album by ID: " + e.getMessage());
         }
+        return null;
+    }
+
+    @Override
+    public Album getAlbumById(int id) {
         return null;
     }
 }
