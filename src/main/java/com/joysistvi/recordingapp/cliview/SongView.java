@@ -70,6 +70,13 @@ public class SongView {
         printSongListTable("----- Active Songs -----", songService.getAllActiveSongs());
     }
 
+    public void displayArchivedSongs() {
+        printSongListTable(
+                "----- Archived Songs -----",
+                songService.getAllArchivedSongs()
+        );
+    }
+
     public void promptCreateSong() {
         System.out.println("\n--- Create Song ---");
         System.out.print("Enter song title: ");
