@@ -1,6 +1,8 @@
+
 package com.joysistvi.recordingapp.model;
 
 public class Song {
+
     private int id;
     private String title;
     private String genre;
@@ -8,11 +10,12 @@ public class Song {
     private int albumId;
     private String albumName;
 
-
     public Song() {
     }
 
-    public Song(int id, String title, String genre, String length, int albumId, String albumName) {
+    // Constructor for retrieving songs
+    public Song(int id, String title, String genre, String length,
+                int albumId, String albumName) {
         this.id = id;
         this.title = title;
         this.genre = genre;
@@ -21,13 +24,14 @@ public class Song {
         this.albumName = albumName;
     }
 
-    public Song(String title, String genre, String length, int albumId, String albumName) {
+    // Constructor for creating songs
+    public Song(String title, String genre, String length,
+                int albumId, String albumName) {
         this.title = title;
         this.genre = genre;
         this.length = length;
         this.albumId = albumId;
         this.albumName = albumName;
-
     }
 
     public int getId() {
@@ -77,6 +81,4 @@ public class Song {
     public void setAlbumName(String albumName) {
         this.albumName = albumName;
     }
-
-
 }

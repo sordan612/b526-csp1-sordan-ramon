@@ -1,6 +1,8 @@
+
 package com.joysistvi.recordingapp.model;
 
 public class Album {
+
     private int id;
     private String name;
     private int year;
@@ -8,34 +10,33 @@ public class Album {
     private String artistName;
     private boolean archived;
 
-
     public Album() {
     }
 
-    public Album(int id, String name, int year, int artistId, String artistName, boolean is_archived) {
+    // Constructor for retrieving albums
+    public Album(int id, String name, int year, int artistId,
+                 String artistName, boolean archived) {
         this.id = id;
         this.name = name;
         this.year = year;
         this.artistId = artistId;
         this.artistName = artistName;
-        this.archived = is_archived;
-
+        this.archived = archived;
     }
 
-
+    // Constructor for creating albums
     public Album(String name, int year, int artistId) {
         this.name = name;
         this.year = year;
         this.artistId = artistId;
-
     }
 
-    public Album(int id, String name, int year, int artistId, Object o) {
+    // Constructor for updating albums
+    public Album(int id, String name, int year, int artistId) {
         this.id = id;
         this.name = name;
         this.year = year;
         this.artistId = artistId;
-        this.archived = (boolean) o;
     }
 
     public int getId() {
@@ -84,9 +85,5 @@ public class Album {
 
     public void setArchived(boolean archived) {
         this.archived = archived;
-    }
-
-    public boolean getArchived() {
-        return archived;
     }
 }

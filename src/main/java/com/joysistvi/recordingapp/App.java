@@ -54,7 +54,11 @@ public class App {
         // 4. Wire Playlist (Repository -> Service -> View)
         PlaylistRepository playlistRepository = new PlaylistRepositoryImpl(db);
         PlaylistService playlistService = new PlaylistServiceImpl(playlistRepository);
-        PlaylistView playlistView = new PlaylistView(playlistService, scanner);
+        PlaylistView playlistView = new PlaylistView(
+                playlistService,
+                songService,
+                scanner
+        );
 
         // 5. Wire User (Repository -> Service -> View)
         UserRepository userRepository = new UserRepositoryImpl(db);
@@ -93,13 +97,15 @@ public class App {
         }
     }
 
+
     private void userDashboard(User currentUser) {
         while (true) {
             clearScreen();
+
             System.out.println("\n=== USER DASHBOARD ===");
             System.out.println("1. Browse Artists, Albums, Songs");
             System.out.println("2. Search Songs");
-            System.out.println("3. Manage Playlist");
+            System.out.println("3. View / Create My Playlists");
             System.out.println("4. Add / Remove Songs in Playlist");
             System.out.println("0. Logout");
 
@@ -107,23 +113,28 @@ public class App {
 
             switch (choice) {
                 case 1 -> browseCatalog();
+
                 case 2 -> {
                     clearScreen();
                     songView.promptSearchSongs();
                     pressEnterToContinue();
                 }
+
                 case 3 -> {
                     clearScreen();
-                    //playlistView.handleMenu(currentUser.getId());
+                    playlistView.handleUserMenu(currentUser.getId());
                 }
+
                 case 4 -> {
                     clearScreen();
-                    //playlistView.handleManageSongsInPlaylist(currentUser.getId());
+                    playlistView.handleManageSongsInPlaylist(currentUser.getId());
                 }
+
                 case 0 -> {
                     clearScreen();
                     return;
                 }
+
                 default -> {
                     System.out.println("Invalid choice. Please try again.");
                     pressEnterToContinue();
@@ -131,6 +142,7 @@ public class App {
             }
         }
     }
+
 
     private void adminDashboard() {
         while (true) {

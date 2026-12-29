@@ -1,7 +1,7 @@
+
 package com.joysistvi.recordingapp.repository;
 
 import com.joysistvi.recordingapp.model.Album;
-import com.joysistvi.recordingapp.model.Artist;
 
 import java.util.List;
 
@@ -16,5 +16,4 @@ public interface AlbumRepository {
     List<Album> searchByName(String keyword);
     Album findById(int id);
     Album getAlbumById(int id);
-
 }
